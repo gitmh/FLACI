@@ -142,7 +142,7 @@
 
                 <!-- Comment blocks -->
                 <div ng-if="::e.type == 'comment'" class="shape" style="left:{{::e.x}}px;top:{{::e.y}}px" >
-                  <div class="comment" ng-bind-html="self.toHTML(e.name)"></div>
+                  <div class="comment" ng-bind="e.name"></div>
                 </div>
               </div>
             </div>
@@ -497,7 +497,7 @@
               ng-dragmove="d.elementDragMove(e,x,y,$event)"
               ng-dragend="d.elementDragEnd(e,x,y,$event)"
               ng-draggable >
-              <div class="comment" ng-bind-html="self.toHTML(e.name)"></div>
+              <div class="comment" ng-bind="e.name"></div>
             </div>
           </div>
         </md-content>

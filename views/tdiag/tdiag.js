@@ -141,11 +141,6 @@
     self.$sce = $sce;
     self.userLogin = userLogin;
 
-    self.toHTML = function(s) {
-      return $sce.trustAsHtml(s.replace(/\n/g,"<br>"));
-    };
-
-
     self.userLogin.autoLogin().success(function(){ self.loadFromServer(); }); 
 
     self.refreshCodemirror = function(){

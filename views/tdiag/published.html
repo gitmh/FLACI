@@ -90,7 +90,7 @@
 
                     <!-- Comment blocks -->
                     <div ng-if="::e.type == 'comment'" class="shape" style="left:{{::e.x}}px;top:{{::e.y}}px" >
-                      <div class="comment" ng-bind-html="self.toHTML(e.name)"></div>
+                      <div class="comment" ng-bind="e.name"></div>
                     </div>
 
                   </div>

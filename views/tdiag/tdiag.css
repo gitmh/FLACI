@@ -73,6 +73,7 @@ button:disabled {
 
 .shape .comment {
   padding:5px;
+  white-space:pre-line;
 /*
   background-color: white;
   box-shadow:2px 2px 1px rgba(0,0,0,0.2);
